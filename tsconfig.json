@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "es2022",                /* Target modern Node.js 20 features */
+    "module": "commonjs",             /* The module system for Node.js */
+    "outDir": "./dist",               /* CRITICAL: Output compiled files to the 'dist' directory */
+    "rootDir": "./src",               /* CRITICAL: Tell the compiler where your source '.ts' files are */
+    "strict": true,                   /* Enforce strict type-checking for better code quality */
+    "esModuleInterop": true,          /* Allow for easier imports from CommonJS modules */
+    "skipLibCheck": true              /* Skip type checking of declaration files (.d.ts) */
+  },
+  "include": [
+    "src/**/*"                        /* Explicitly include all files in the 'src' directory */
+  ],
+  "exclude": [
+    "node_modules"                    /* Exclude the node_modules folder from compilation */
+  ]
+}
